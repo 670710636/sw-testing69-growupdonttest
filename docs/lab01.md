@@ -12,6 +12,9 @@ Microsoft ประเมินว่ามี Windows ได้รับผล�
 
 (หัวข้อ 3 ถึง 5 เขียนต่อในรูปแบบเดียวกัน)
 
+## 5 การทดสอบระดับใดควรจับได้
+
+
 ## แหล่งอ้างอิง
 
 - CrowdStrike. (2024). External Technical Root Cause Analysis - Channel File 291.
