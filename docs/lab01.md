@@ -23,6 +23,7 @@ Microsoft ประเมินว่ามี Windows ได้รับผล�
 
 - BBC News ไทย. (13 พฤศจิกายน 2569). บทความข่าวเกี่ยวกับเหตุการณ์ Microsoft 365. BBC News ไทย. https://www.bbc.com/thai/articles/cmn4ky7wkee3o
 - University of Bath. (2026, November 13). Microsoft 365 – Global Outage. University of Bath IT Status. https://status.bath.ac.uk/incident/1124080
+- BBC News ไทย. (2026). ระบบไมโครซอฟท์ล่ม ส่งผลกระทบคนนับแสนทั่วโลก มีสาเหตุมาจากอะไร ?. https://www.bbc.com/thai/articles/cmn4ky7wkee3o
 
 ## การใช้ AI
 
