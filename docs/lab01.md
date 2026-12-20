@@ -20,8 +20,7 @@ Microsoft ประเมินว่ามี Windows ได้รับผล�
 
 ## แหล่งอ้างอิง
 
-- Hostatom. (2026). Microsoft เผยบั๊กเก่าเป็นต้นเหตุ Microsoft 365 ล่มทั่วโลก. เผยแพร่วันที่ 17 พฤศจิกายน 2026 (อ้างอิงจาก BleepingComputer). https://www.hostatom.com/content/67684/
-- BBC News ไทย. (2026). ระบบไมโครซอฟท์ล่ม ส่งผลกระทบคนนับแสนทั่วโลก มีสาเหตุมาจากอะไร ?. https://www.bbc.com/thai/articles/cmn4ky7wkee3o
+- 
 
 ## การใช้ AI
 
