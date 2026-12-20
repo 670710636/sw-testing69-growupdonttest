@@ -59,7 +59,6 @@
 
 - BBC News ไทย. (13 พฤศจิกายน 2569). บทความข่าวเกี่ยวกับเหตุการณ์ Microsoft 365. BBC News ไทย. https://www.bbc.com/thai/articles/cmn4ky7wkee3o
 - University of Bath. (2026, November 13). Microsoft 365 – Global Outage. University of Bath IT Status. https://status.bath.ac.uk/incident/1124080
-- BBC News ไทย. (2026). ระบบไมโครซอฟท์ล่ม ส่งผลกระทบคนนับแสนทั่วโลก มีสาเหตุมาจากอะไร ?. https://www.bbc.com/thai/articles/cmn4ky7wkee3o
 - Thairath. (17 พฤศจิกายน 2569). Microsoft แจงต้นตอ Microsoft 365 ล่มทั่วโลก บั๊กแฝงจากอัปเดตกรกฎาคม ซุ่มนานสามเดือนก่อนปะทุ. https://www.thairath.co.th/lifestyle/tech/2972952
 - HackerNoon. (2026, November 17). Microsoft Explains Cause of Worldwide Microsoft 365 Outage: Hidden Bug from July Update Dormant for Three Months Before Surfacing. https://en.thairath.co.th/lifestyle/tech/2972952
 
