@@ -25,10 +25,11 @@ Microsoft ประเมินว่ามี Windows ได้รับผล�
 - University of Bath. (2026, November 13). Microsoft 365 – Global Outage. University of Bath IT Status. https://status.bath.ac.uk/incident/1124080
 - BBC News ไทย. (2026). ระบบไมโครซอฟท์ล่ม ส่งผลกระทบคนนับแสนทั่วโลก มีสาเหตุมาจากอะไร ?. https://www.bbc.com/thai/articles/cmn4ky7wkee3o
 - Thairath. (17 พฤศจิกายน 2569). Microsoft แจงต้นตอ Microsoft 365 ล่มทั่วโลก บั๊กแฝงจากอัปเดตกรกฎาคม ซุ่มนานสามเดือนก่อนปะทุ. https://www.thairath.co.th/lifestyle/tech/2972952
+- HackerNoon. (2026, November 17). Microsoft Explains Cause of Worldwide Microsoft 365 Outage: Hidden Bug from July Update Dormant for Three Months Before Surfacing. https://en.thairath.co.th/lifestyle/tech/2972952
 
 ## การใช้ AI
 
 กลุ่มใช้ AI ช่วย ... เรื่อง คือ
 - ค้นหาแหล่งอ้างอิงเพิ่มเติม และช่วยวิเคราะว่าเมื่อตรวจจับได้ในการทดสอบระดับนี้ มีแนวทางว่าควรทดสอบอย่างไร
 - ใช้ช่วยค้นหาข้อมูลข่าวและแหล่งอ้างอิงเพิ่มเติม และช่วยตรวจสอบความถูกต้องเทียบกับบทความอ้างอิงจริง
-- ค้นหาแหล่งอ้างอิงเพิ่มเติม และอธิบายเรื่อง V-Model และช่วยวิเคราะห์ว่าเป็นประเภทไหน
+- ค้นหาแหล่งอ้างอิงเพิ่มเติม อธิบายเรื่อง V-Model และช่วยวิเคราะห์ว่าเป็นประเภทไหน
